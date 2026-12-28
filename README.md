@@ -139,7 +139,7 @@ Esses artefatos auxiliam na análise dos resultados e na identificação de falh
 
 ## 👩‍💻 Autoria
 
-**Bianca Alves Pinheiro**
+**Bianca de Oliveira Pinheiro**
 
 *QA Automation | Em transição de QA Manual para QA Automation*
 
